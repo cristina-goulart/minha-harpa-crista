@@ -14,4 +14,4 @@ Depois que o GitHub Pages publicar:
 
 ## Contato
 
-E-mail de suporte no site: `suporte@minhaharpacrista.app`. Configure essa caixa (ou troque o endereço nos HTML) antes da revisão da Apple.
+E-mail de suporte no site: `minhaharpacristasuporte@gmail.com`. Configure essa caixa (ou troque o endereço nos HTML) antes da revisão da Apple.
